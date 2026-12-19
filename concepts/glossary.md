@@ -77,6 +77,7 @@ Short definitions, kept alphabetical. When a term gets its own note, link the te
 
 ## S
 
+- **[Skill (Agent Skill)](../tools/claude-code-skills.md)**: A folder with a `SKILL.md` file of instructions, sometimes with scripts and resources, that an agent loads when a task calls for it. Until then, only the skill's name and description sit in the context.
 - **Structured output**: Constraining a model's output to a schema, such as JSON.
 - **System prompt**: Instructions placed before the conversation that set the model's role, rules and context.
 

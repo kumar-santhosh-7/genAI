@@ -1,6 +1,6 @@
 ---
 title:
-category:           # framework | library | api | vector-db | eval | app | infra
+category:           # framework | library | api | vector-db | eval | app | infra | extension
 website:
 repo:
 licence:
